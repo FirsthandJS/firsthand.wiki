@@ -1,0 +1,43 @@
+### [Firsthand](Home)
+
+**Guide**
+
+- [Getting started](Guide-Getting-started)
+- [Reactivity](Guide-Reactivity)
+- [Components](Guide-Components)
+- [Rendering](Guide-Rendering)
+- [Context and lifecycle](Guide-Context-and-lifecycle)
+- [Events and forms](Guide-Events-and-forms)
+- [Styling](Guide-Styling)
+- [Routing](Guide-Routing)
+- [Data](Guide-Data)
+- [Web components](Guide-Web-components)
+- [React interop](Guide-React-interop)
+- [Testing](Guide-Testing)
+- [Performance](Guide-Performance)
+- [Building](Guide-Building)
+
+**API reference**
+
+- [compiler](API-compiler)
+- [core](API-core)
+- [dom](API-dom)
+- [jsx-runtime](API-jsx-runtime)
+- [query](API-query)
+- [react](API-react)
+- [router](API-router)
+- [styled](API-styled)
+- [testing](API-testing)
+
+**Architecture**
+
+- [Architecture README](Architecture-README)
+- [Architecture Mutation testing](Architecture-Mutation-testing)
+- [Architecture Profiling](Architecture-Profiling)
+- [Architecture Risks](Architecture-Risks)
+- [Decisions (ADRs)](Decisions)
+
+**Elsewhere**
+
+- [Repository](https://github.com/FirsthandJS/firsthand)
+- [npm](https://www.npmjs.com/org/firsthandjs)
