@@ -21,6 +21,7 @@
 
 - [compiler](API-compiler)
 - [core](API-core)
+- [deep](API-deep)
 - [dom](API-dom)
 - [jsx-runtime](API-jsx-runtime)
 - [query](API-query)

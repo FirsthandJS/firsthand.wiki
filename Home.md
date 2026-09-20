@@ -35,6 +35,7 @@ One page per package, listing every export with its signature.
 | [`@firsthandjs/dom`](API-dom)                 | 4.15 kB     | Components, rendering, elements, lists, portals    |
 | [`@firsthandjs/jsx-runtime`](API-jsx-runtime) | 0.59 kB     | JSX types, and the runtime fallback                |
 | [`@firsthandjs/compiler`](API-compiler)       | build only  | The TSX transform and the bundler plugin           |
+| [`@firsthandjs/deep`](API-deep)               | 0.72 kB     | Deep reactivity: every property is a signal        |
 | [`@firsthandjs/router`](API-router)           | 3.36 kB     | Typed routes, links, history, lazy routes          |
 | [`@firsthandjs/query`](API-query)             | 3.23 kB     | The cache, tags, REST, GraphQL, codegen            |
 | [`@firsthandjs/styled`](API-styled)           | 1.97 kB     | CSS-in-JS with custom properties                   |

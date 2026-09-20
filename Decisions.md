@@ -25,3 +25,4 @@ performance or semantics are affected.
 | [0015](ADR-0015-Styling-with-custom-properties)                   | A prop change is a custom property, not a new class        | accepted                          |
 | [0016](ADR-0016-Interop-with-component-libraries)                 | Web components first, and a React bridge for the rest      | accepted                          |
 | [0017](ADR-0017-Foreign-element-types)                            | Element types this framework does not own                  | accepted                          |
+| [0018](ADR-0018-Deep-reactivity-as-its-own-package)               | Deep reactivity beside signals, not inside them            | accepted                          |
