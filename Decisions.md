@@ -26,3 +26,4 @@ performance or semantics are affected.
 | [0016](ADR-0016-Interop-with-component-libraries)                 | Web components first, and a React bridge for the rest      | accepted                          |
 | [0017](ADR-0017-Foreign-element-types)                            | Element types this framework does not own                  | accepted                          |
 | [0018](ADR-0018-Deep-reactivity-as-its-own-package)               | Deep reactivity beside signals, not inside them            | accepted                          |
+| [0019](ADR-0019-Strict-reactivity)                                | Strict reactivity, paid for at build time                  | accepted                          |

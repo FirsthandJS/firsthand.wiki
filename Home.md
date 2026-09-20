@@ -31,7 +31,7 @@ One page per package, listing every export with its signature.
 
 | Package                                                | Size (gzip) | What it is                                         |
 | ------------------------------------------------------ | ----------- | -------------------------------------------------- |
-| [`@firsthandjs/core`](API-core)               | 2.29 kB     | Signals, computeds, effects, context, owners       |
+| [`@firsthandjs/core`](API-core)               | 2.36 kB     | Signals, computeds, effects, context, owners       |
 | [`@firsthandjs/dom`](API-dom)                 | 4.15 kB     | Components, rendering, elements, lists, portals    |
 | [`@firsthandjs/jsx-runtime`](API-jsx-runtime) | 0.59 kB     | JSX types, and the runtime fallback                |
 | [`@firsthandjs/compiler`](API-compiler)       | build only  | The TSX transform and the bundler plugin           |
