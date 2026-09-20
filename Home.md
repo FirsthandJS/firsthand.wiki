@@ -21,9 +21,11 @@ Read in order the first time; each page assumes the ones before it.
 | 9   | [Data](Guide-Data)                                   | The tag-based cache, REST, GraphQL, `.gql` files and codegen      |
 | 10  | [Web components](Guide-Web-components)               | Using them, and publishing your own components as custom elements |
 | 11  | [React interop](Guide-React-interop)                 | MUI and friends, and what the bridge costs                        |
-| 12  | [Testing](Guide-Testing)                             | Vitest, Playwright, Storybook, and what is worth asserting        |
-| 13  | [Performance](Guide-Performance)                     | What is fast by construction, what is not, and how to measure     |
-| 14  | [Building and deploying](Guide-Building)             | The compiler, bundlers, chunking, hosting                         |
+| 12  | [Internationalisation](Guide-Internationalisation)   | i18next and friends, made reactive                                |
+| 13  | [Testing](Guide-Testing)                             | Vitest, Playwright, Storybook, and what is worth asserting        |
+| 14  | [Devtools](Guide-Devtools)                           | See what updates what, why it ran, and what the cache did         |
+| 15  | [Performance](Guide-Performance)                     | What is fast by construction, what is not, and how to measure     |
+| 16  | [Building and deploying](Guide-Building)             | The compiler, bundlers, chunking, hosting                         |
 
 ## Reference
 
@@ -31,15 +33,17 @@ One page per package, listing every export with its signature.
 
 | Package                                                | Size (gzip) | What it is                                         |
 | ------------------------------------------------------ | ----------- | -------------------------------------------------- |
-| [`@firsthandjs/core`](API-core)               | 2.36 kB     | Signals, computeds, effects, context, owners       |
-| [`@firsthandjs/dom`](API-dom)                 | 4.15 kB     | Components, rendering, elements, lists, portals    |
-| [`@firsthandjs/jsx-runtime`](API-jsx-runtime) | 0.59 kB     | JSX types, and the runtime fallback                |
+| [`@firsthandjs/core`](API-core)               | 2.42 kB     | Signals, computeds, effects, context, owners       |
+| [`@firsthandjs/dom`](API-dom)                 | 4.30 kB     | Components, rendering, elements, lists, portals    |
+| [`@firsthandjs/jsx-runtime`](API-jsx-runtime) | 0.60 kB     | JSX types, and the runtime fallback                |
 | [`@firsthandjs/compiler`](API-compiler)       | build only  | The TSX transform and the bundler plugin           |
-| [`@firsthandjs/deep`](API-deep)               | 0.72 kB     | Deep reactivity: every property is a signal        |
-| [`@firsthandjs/router`](API-router)           | 3.36 kB     | Typed routes, links, history, lazy routes          |
-| [`@firsthandjs/query`](API-query)             | 3.23 kB     | The cache, tags, REST, GraphQL, codegen            |
-| [`@firsthandjs/styled`](API-styled)           | 1.97 kB     | CSS-in-JS with custom properties                   |
-| [`@firsthandjs/react`](API-react)             | 0.66 kB     | React components inside Firsthand, directly or not |
+| [`@firsthandjs/deep`](API-deep)               | 0.74 kB     | Deep reactivity: every property is a signal        |
+| [`@firsthandjs/devtools`](API-devtools)       | 1.96 kB     | **Experimental.** What updates what, why, and when |
+| [`@firsthandjs/i18n`](API-i18n)               | 0.38 kB     | i18next and friends, made reactive                 |
+| [`@firsthandjs/router`](API-router)           | 3.44 kB     | Typed routes, links, history, lazy routes          |
+| [`@firsthandjs/query`](API-query)             | 3.32 kB     | The cache, tags, REST, GraphQL, codegen            |
+| [`@firsthandjs/styled`](API-styled)           | 2.02 kB     | CSS-in-JS with custom properties                   |
+| [`@firsthandjs/react`](API-react)             | 0.68 kB     | React components inside Firsthand, directly or not |
 | [`@firsthandjs/testing`](API-testing)         | dev only    | `mount`, `cleanup`, leak probes                    |
 
 Sizes are measured by `npm run build` and published in the

@@ -27,3 +27,5 @@ performance or semantics are affected.
 | [0017](ADR-0017-Foreign-element-types)                            | Element types this framework does not own                  | accepted                          |
 | [0018](ADR-0018-Deep-reactivity-as-its-own-package)               | Deep reactivity beside signals, not inside them            | accepted                          |
 | [0019](ADR-0019-Strict-reactivity)                                | Strict reactivity, paid for at build time                  | accepted                          |
+| [0020](ADR-0020-Devtools-without-a-runtime-cost)                  | Devtools that production does not pay for                  | accepted                          |
+| [0021](ADR-0021-Localisation-as-an-adapter)                       | Localisation as an adapter, not a library                  | accepted                          |

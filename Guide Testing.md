@@ -1,7 +1,7 @@
 # Testing
 
-[Index](Home) · Previous: [React interop](Guide-React-interop) · Next:
-[Performance](Guide-Performance)
+[Index](Home) · Previous: [Internationalisation](Guide-Internationalisation) · Next:
+[Devtools](Guide-Devtools)
 
 ---
 
@@ -14,10 +14,14 @@ view.get<HTMLButtonElement>('button').click();
 expect(view.text()).toBe('1'); // no await, no flush, no act()
 ```
 
-This repository tests itself the way it documents here: 561 unit and compiler
-tests under Vitest, and 29 cross-engine tests under Playwright — 87 runs across
-Chromium, Firefox and WebKit — covering the framework, the router, the query
+<!-- tests:start -->
+<!-- prettier-ignore-start -->
+This repository tests itself the way it documents here: 759 unit and
+compiler tests under Vitest, and 87 runs under Playwright across
+Chromium, Firefox and WebKit, covering the framework, the router, the query
 cache and all seven example applications.
+<!-- prettier-ignore-end -->
+<!-- tests:end -->
 
 ## Vitest
 
@@ -243,4 +247,4 @@ them at 100 % coverage with mutation testing on top.
 
 ---
 
-Next: [Performance](Guide-Performance).
+Next: [Devtools](Guide-Devtools).

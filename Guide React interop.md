@@ -1,7 +1,7 @@
 # React interop
 
 [Index](Home) · Previous: [Web components](Guide-Web-components) ·
-Next: [Testing](Guide-Testing)
+Next: [Internationalisation](Guide-Internationalisation)
 
 ---
 
@@ -180,4 +180,4 @@ deserve the real one. The reasoning is in
 
 ---
 
-Next: [Testing](Guide-Testing).
+Next: [Internationalisation](Guide-Internationalisation).
