@@ -23,12 +23,12 @@
 
 - [compiler](API-compiler)
 - [core](API-core)
+- [data](API-data)
 - [deep](API-deep)
 - [devtools](API-devtools)
 - [dom](API-dom)
 - [i18n](API-i18n)
 - [jsx-runtime](API-jsx-runtime)
-- [query](API-query)
 - [react](API-react)
 - [router](API-router)
 - [styled](API-styled)
