@@ -30,3 +30,7 @@ performance or semantics are affected.
 | [0020](ADR-0020-Devtools-without-a-runtime-cost)                  | Devtools that production does not pay for                      | accepted                                            |
 | [0021](ADR-0021-Localisation-as-an-adapter)                       | Localisation as an adapter, not a library                      | accepted                                            |
 | [0022](ADR-0022-Resources-not-a-cache)                            | Resources and invalidation, with caching left to the transport | accepted                                            |
+| [0023](ADR-0023-One-cache-at-the-transport-edge)                  | One cache, at the transport edge                               | accepted                                            |
+| [0024](ADR-0024-An-invalidation-outlives-its-reader)              | An invalidation outlives the resource that was watching        | accepted                                            |
+| [0025](ADR-0025-Tags-as-cache-metadata)                           | Tags as cache metadata, never as cache identity                | accepted                                            |
+| [0026](ADR-0026-A-function-is-a-reactive-scope)                   | A function is a reactive scope, one level up                   | accepted                                            |
