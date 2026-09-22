@@ -1,7 +1,7 @@
 # ADR-0027: Server rendering is a second compiler target, and hydration adopts
 
 **Status:** accepted · 2026-09-22 · extends
-[ADR-0005](https://github.com/FirsthandJS/firsthand/blob/main/docs/adr/0005-props-are-accessors.md), [ADR-0009](ADR-0009-Compiler-templates-and-thunks),
+[ADR-0005](ADR-0005-Reactive-props-via-accessors), [ADR-0009](ADR-0009-Compiler-templates-and-thunks),
 [ADR-0022](ADR-0022-Resources-not-a-cache)
 
 ## Problem

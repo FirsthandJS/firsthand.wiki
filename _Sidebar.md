@@ -39,6 +39,7 @@
 **Architecture**
 
 - [Architecture README](Architecture-README)
+- [Architecture Code rules](Architecture-Code-rules)
 - [Architecture Mutation testing](Architecture-Mutation-testing)
 - [Architecture Profiling](Architecture-Profiling)
 - [Architecture Risks](Architecture-Risks)

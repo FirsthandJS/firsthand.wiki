@@ -1,6 +1,6 @@
 # @firsthandjs/styled
 
-[Reference index](Home#reference) · 2.02 kB gzip · depends on
+[Reference index](Home#reference) · 2.03 kB gzip · depends on
 `@firsthandjs/dom`
 
 Styled components, compiled once per template rather than once per instance.

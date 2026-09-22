@@ -1,6 +1,6 @@
 # @firsthandjs/dom
 
-[Reference index](Home#reference) · 4.30 kB gzip · depends on
+[Reference index](Home#reference) · 5.36 kB gzip · depends on
 `@firsthandjs/core`
 
 Components, rendering, and the DOM parts the compiler emits. Re-exports

@@ -63,6 +63,8 @@ Sizes are measured by `npm run build` and published in the
 - [ADRs](Home) — every decision with performance or semantic consequences,
   including the ones measurement proved wrong.
 - [Performance plan](https://github.com/FirsthandJS/firsthand/blob/main/PERFORMANCE_PLAN.md) and
+  [code rules](Architecture-Code-rules) — the limits a tool enforces and
+  where each number came from — the
   [risk register](Architecture-Risks) — what was predicted, and what
   actually happened.
 
