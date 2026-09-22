@@ -26,6 +26,7 @@ Read in order the first time; each page assumes the ones before it.
 | 14  | [Devtools](Guide-Devtools)                           | See what updates what, why it ran, and what the cache did         |
 | 15  | [Performance](Guide-Performance)                     | What is fast by construction, what is not, and how to measure     |
 | 16  | [Building and deploying](Guide-Building)             | The compiler, bundlers, chunking, hosting                         |
+| 17  | [Server rendering](Guide-Server-rendering)           | Rendering to markup, hydration, and data that crosses the wire    |
 
 ## Reference
 
@@ -36,6 +37,7 @@ One page per package, listing every export with its signature.
 | [`@firsthandjs/core`](API-core)                        | 2.36 kB     | Signals, computeds, effects, context, owners       |
 | [`@firsthandjs/dom`](API-dom)                          | 4.20 kB     | Components, rendering, elements, lists, portals    |
 | [`@firsthandjs/jsx-runtime`](API-jsx-runtime)          | 0.59 kB     | JSX types, and the runtime fallback                |
+| [`@firsthandjs/server`](API-server)                    | server only | Rendering to markup, for a server                  |
 | [`@firsthandjs/compiler`](API-compiler)                | build only  | The TSX transform and the bundler plugin           |
 | [`@firsthandjs/deep`](API-deep)                        | 0.72 kB     | Deep reactivity: every property is a signal        |
 | [`@firsthandjs/devtools`](API-devtools)                | 6.29 kB     | **Experimental.** What updates what, why, and when |

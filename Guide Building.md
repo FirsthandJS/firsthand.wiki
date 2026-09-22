@@ -150,4 +150,4 @@ is what every example here does.
 
 ---
 
-Back to the [index](Home).
+Next: [Server rendering](Guide-Server-rendering) · Back to the [index](Home).

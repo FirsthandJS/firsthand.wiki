@@ -34,3 +34,4 @@ performance or semantics are affected.
 | [0024](ADR-0024-An-invalidation-outlives-its-reader)              | An invalidation outlives the resource that was watching        | accepted                                            |
 | [0025](ADR-0025-Tags-as-cache-metadata)                           | Tags as cache metadata, never as cache identity                | accepted                                            |
 | [0026](ADR-0026-A-function-is-a-reactive-scope)                   | A function is a reactive scope, one level up                   | accepted                                            |
+| [0027](ADR-0027-Server-rendering-and-hydration)                   | Server rendering as a second compiler target, hydration adopts | accepted                                            |

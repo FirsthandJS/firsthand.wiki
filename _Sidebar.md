@@ -18,6 +18,7 @@
 - [Devtools](Guide-Devtools)
 - [Performance](Guide-Performance)
 - [Building](Guide-Building)
+- [Server rendering](Guide-Server-rendering)
 
 **API reference**
 
@@ -31,6 +32,7 @@
 - [jsx-runtime](API-jsx-runtime)
 - [react](API-react)
 - [router](API-router)
+- [server](API-server)
 - [styled](API-styled)
 - [testing](API-testing)
 
