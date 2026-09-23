@@ -35,3 +35,5 @@ performance or semantics are affected.
 | [0025](ADR-0025-Tags-as-cache-metadata)                           | Tags as cache metadata, never as cache identity                | accepted                                            |
 | [0026](ADR-0026-A-function-is-a-reactive-scope)                   | A function is a reactive scope, one level up                   | accepted                                            |
 | [0027](ADR-0027-Server-rendering-and-hydration)                   | Server rendering as a second compiler target, hydration adopts | accepted                                            |
+| [0028](ADR-0028-Async-work-has-an-owner)                          | Async work has an owner, and a task is the adapter             | accepted                                            |
+| [0029](ADR-0029-A-mutation-is-not-a-read)                         | A mutation is not a read, so it does not abort by default      | accepted                                            |

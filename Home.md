@@ -14,7 +14,7 @@ Read in order the first time; each page assumes the ones before it.
 | 2   | [Reactivity](Guide-Reactivity)                       | Signals, computeds, effects, batching, when the DOM updates       |
 | 3   | [Components](Guide-Components)                       | Running once, props, children, what replaces re-rendering         |
 | 4   | [Rendering](Guide-Rendering)                         | Conditionals, lists and keys, fragments, portals, refs            |
-| 5   | [Context and lifecycle](Guide-Context-and-lifecycle) | Sharing values, cleanup, error boundaries, the owner tree         |
+| 5   | [Context and lifecycle](Guide-Context-and-lifecycle) | Sharing values, cleanup, error boundaries, the owner tree, async  |
 | 6   | [Events and forms](Guide-Events-and-forms)           | Delegation, custom events, controlled inputs, validation          |
 | 7   | [Styling](Guide-Styling)                             | Plain CSS, `class`, and `@firsthandjs/styled`                     |
 | 8   | [Routing](Guide-Routing)                             | Nested routes, params, links, code loaded on demand               |
